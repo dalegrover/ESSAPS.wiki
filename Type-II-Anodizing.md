@@ -1,4 +1,3 @@
-# Type II Anodizing
 In this project, we are concerned with anodizing aluminum, primarily for color, and secondarily for wear resistance.
 
 Type II anodizing has a porous layer of an aluminum oxide; the porosity allows the introduction of dyes, while the aluminum oxide itself is much harder than the underlying aluminum (or more commonly, an aluminum alloy).  For dyeing, a layer thickness of between 0.5 and 1 mil is typical, though some claim the dye can only penetrate to about 0.7 mil so anything more is wasted effort.
