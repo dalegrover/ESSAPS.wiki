@@ -15,3 +15,5 @@ Given ASF, surface area, ramp time, and target thickness, calculates current, to
 This device doesn't do anything that a constant-current power supply plus an attentive person with a calculator can't do. But, it will do the ramping, timing, and peak resistance detection autonomously, freeing the operator to do other things.
 
 ## [Type II Anodizing Overview](https://github.com/dalegrover/ESSAPS/wiki/Type-II-Anodizing)
+## [Hardware](https://github.com/dalegrover/ESSAPS/wiki/Hardware)
+## [Capacitor Discharge Welding Option](https://github.com/dalegrover/ESSAPS/wiki/Capacitor-Discharge-Welding-Option)
