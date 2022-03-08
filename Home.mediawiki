@@ -1,3 +1,0 @@
-# An Experimental Small-Scale Anodizing Power Supply
-
-## [[Anodizing|Type II Anodizing]]
