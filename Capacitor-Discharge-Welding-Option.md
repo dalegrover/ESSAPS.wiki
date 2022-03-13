@@ -11,8 +11,9 @@ Paul provided some hints about the design, key amongst them being:
 * No transistors in the output--direct connection to the capacitor
 * 50V maximum (most welds in the 25-35V range)
 * Used a "100 KHz pulse width modulated DC/DC converter"
+Elsewhere we learn that the smaller model used a 12V 300mA power supply.
 
-For a standalone CDW, the charging and maintaining circuit would be the bulk of the design.  However, in the anodizing power supply we have a programmable constant-current supply with voltage feedback.  It is trivial to add some relays and be able to charge (and discharge) a large value capacitor for CDW.
+For a standalone CDW, the charging and maintaining circuit would be the bulk of the design.  However, in the ESSAPS we have a programmable constant-current supply with voltage feedback.  It is trivial to add some relays and be able to charge (and discharge) a large value capacitor for CDW, along with monitoring the leads to know when to wait and when to charge.
 
 Energy in a capacitor (measured in Joules, or watt-seconds) is
 E=(C*V^2)/2
@@ -36,3 +37,30 @@ The value of the capacitor is calculated above, and will be in the 30,000 uF - 1
 This prototype used a 48V power supply to roughly agree with the Sputwelder specifications (50V maximum), but increasing the capacitor size would allow a lower voltage to work while still delivering the same energy.  Staying with the same family (i.e., the Kemet ALS70 aluminum electrolytic), we find a 63V 91,000 uF is $45 and, if fully charged, would be 180J.  The 40V 270,000 uF fully charged would be 216J, for $48.  It may be the case that reducing the power supply voltage would 1) increase the current available for anodizing for a given size of power supply (e.g., 500W), and 2) reduce the voltage exposed to the user. 
 
 (Interestingly, anodizing is used in creating certain electrolytic capacitors.)
+
+The prototype uses 12 AWG stranded silicone wire and heavy-duty alligator clips for connection between the capacitor and the workpiece/wire.  For charging, 18 AWG is fine, given the low current.
+
+# Usage
+
+From the main page select CDW mode.
+If the capacitor value is not given or correct, make sure the CDW leads are not touching anything and click the "CAP TEST" button to set the approximate capacitor value.  You can repeat this test if the value doesn't look right.
+Connect the CDW leads, one to the workpiece and one to the aluminum wire.  Do not have them touching.
+Enter the desired energy.  Small diameter aluminum wire will require lower energy.  Range is 0-100 J or so.  Press "CALCULATE VOLTAGE".
+Click on "WELD".  Wait for the red LED to light up.  When it is lit, you can bring the wire against the workpiece in a snapping action.  There will be a loud spark.
+The power supply will monitor the connection and not try to charge the capacitor until you disconnect a CDW lead, at which time the capacitor will be charged up.
+To end CDW mode, click on the "ANODIZE MODE" button.
+
+# CDW/"Sputwelder" Resources
+
+"Sputwelder" developed by Paul Yursis (deceased) for Caswell in 2004.  "Pure Power Systems" Pure Power Systems, LLC. Columbia, Maryland, USA.
+
+https://www.youtube.com/watch?v=qr-zd6StOOw  at 13:45
+
+Sold by Caswell from 9/2004 to 6/2005--no longer offered by 11/2005.
+
+Yursis explaining the background of the Sputwelder:  https://forum.caswellplating.com/forum/anodizing-questions/2253-sick-of-bad-connections-see-the-sput-welder-now-available/page3
+
+A home-built CDW:  http://www.homegunsmith.com/cgi-bin/ib3/ikonboard.cgi?act=ST;f=3;t=18026;st=0
+
+
+
