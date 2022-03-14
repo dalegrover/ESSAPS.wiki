@@ -18,6 +18,12 @@ The schematic shows two options--anodizing only (upper dashed box), or anodizing
 
 The box is an 18 or 20 gauge steel enclosure plasma cut, bent, spot welded, and power coated.  Rivnuts provide mounting for a side panel (plastic)  The ESP-32 module being used does not have a connection for an external antenna, so some provision must be made for a WiFi signal--hence the plastic side panel.
 
+The Fusion 360 file for the enclosure is [here](https://github.com/dalegrover/ESSAPS/blob/main/images/Anodizer%20Enclosure%20V1%20v21.f3d).
+
+A flattened PDF of the enclosure is at [enclosure sheet metal](https://github.com/dalegrover/ESSAPS/blob/main/images/AnodV1Final.pdf)
+
+**Important note--the above model and PDF have the opening for the DPS5015 display as too wide.  It should be narrowed.**
+
 Filters are present on both the fan and the intake.
 
 It is handy to mount the PCB for the DPS5015 module, the ESP-32, relay module, piezo module, and power resistor on a sub-panel.  This allows wiring at the benchtop, and then mounts with just a few screws.  Rivnuts provide built-in spacing.
