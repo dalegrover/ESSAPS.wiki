@@ -12,4 +12,4 @@ Turn on the anodizing power supply.
 Wait a moment for the WiFi to come on line.
 Connect to the WiFi server:  SSID of "Anodize5" (or similar), with a password of "987654321".
 You should see a page like:
-![web page](https://github.com/dalegrover/ESSAPS/blob/main/images/webFirstPage.jpg)
+![web page](https://github.com/dalegrover/ESSAPS/blob/main/images/webStartPage.jpg)
