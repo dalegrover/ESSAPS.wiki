@@ -7,3 +7,5 @@ Instead of creating a controllable constant-current source, a CC/CV buck regulat
 
 The final module is the controller.  While it apparently is possible to reprogram the microcontroller in the DPS5015, which already has a graphic display and interface buttons and knobs, a simple version change by the manufacturer could cause complications.  Using a separate microcontroller insulates from any version changes to the DPS5015.  To reduce cost, a WiFi enabled module, the ESP-WROOM-32 was picked, so the user interacts via a web page served by the anodizing power supply.  This also allows the device to generate plots and to upload data collected during the anodizing run.  While the ESP32 is not supported out of the box in the Arduino environment, it is relatively easy to add support using the built-in boards manager.
 
+![schematic / wiring diagram anodizing power supply](https://github.com/dalegrover/ESSAPS/blob/main/images/AnodizerV4.png)
+[Schematic in PDF.](https://github.com/dalegrover/ESSAPS/blob/main/images/AnodizerV4.pdf).
