@@ -1,3 +1,4 @@
+![inside anodizing power supply](https://github.com/dalegrover/ESSAPS/blob/main/images/AnodizeInside.jpg)
 The components were picked to create a low-cost power supply capable of anodizing small batches in an automated way.  (Here "low-cost" is under $100, not including case or capacitor-discharge welding.)
 
 A switching power supply provides power inexpensively.  12A is sufficient for 12 ASF for 1 sq ft of workpiece; at low current density (e.g., 4.5 ASF), 10A is sufficient for more than 2 sq ft.  36V gives plenty of headroom for the constant current / constant voltage regulator; 24V could be tried but may be a bit too low for some applications.  A 480W 10A 48V supply also supports capacitor discharge welding, and is used in the current prototype.  However, with a larger but lower voltage capacitor, 36V may be a sweet spot.  (10A 36V 360W power supply, about $30 on Amazon.)
