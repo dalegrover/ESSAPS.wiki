@@ -4,4 +4,12 @@ The main code is in essaps.ino.  It is not necessarily pretty.  It is written as
 
 A single web address is used, the contents varying by state.  A simple auto refresh every 5 seconds updates the page.
 
-To use:
+# Use
+
+Disconnect the CDW leads and safely clip them so they won't short.
+Connect the anodizing leads:  +/anode to the workpiece, -/cathode to the cathode.
+Turn on the anodizing power supply.
+Wait a moment for the WiFi to come on line.
+Connect to the WiFi server:  SSID of "Anodize5" (or similar), with a password of "987654321".
+You should see a page like:
+![web page](https://github.com/dalegrover/ESSAPS/blob/main/images/webFirstPage.jpg)
