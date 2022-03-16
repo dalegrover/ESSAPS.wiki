@@ -16,4 +16,5 @@ This device doesn't do anything that a constant-current power supply plus an att
 
 ## [Type II Anodizing Overview](https://github.com/dalegrover/ESSAPS/wiki/Type-II-Anodizing)
 ## [Hardware](https://github.com/dalegrover/ESSAPS/wiki/Hardware)
+## [Software](https://github.com/dalegrover/ESSAPS/wiki/Software)
 ## [Capacitor Discharge Welding Option](https://github.com/dalegrover/ESSAPS/wiki/Capacitor-Discharge-Welding-Option)
