@@ -4,6 +4,22 @@ The main code is in essaps.ino.  The code is not necessarily pretty.  It is writ
 
 A single web address is used, the contents varying by state.  A simple auto refresh every 5 seconds updates the page.
 
+# Build / Install
+
+Build the code using the Arduino IDE. Follow the directions to add the ESP32 support to Arduino from, for example, https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html It should then be possible to connect a USB cable to the ESP-32 and program it. Settings:
+
+Board: "ESP32 Dev Module"
+Upload Speed: "921600"
+CPU Frequency: "240MHz (WiFi/BT)"
+Flash Frequency: "80MHz"
+Flash Mode: "QIO"
+Flash Size: "4MB (32Mb)"
+Partition Scheme: "Default 4MB with spiffs (1.2MB APP/1.5MB SPIFFS)"
+Core Debug Level: "None"
+PSRAM: "Disabled" You may need to select the appropriate USB serial port.
+
+You should be able to download the code like an Arduino board.
+
 # Use
 
 Disconnect the CDW leads and safely clip them so they won't short.
