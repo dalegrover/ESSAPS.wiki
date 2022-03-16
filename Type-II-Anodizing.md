@@ -6,17 +6,17 @@ Type II anodizing has a porous layer of an aluminum oxide; the porosity allows t
 
 (Type III, or "hard" anodizing, produces a thicker layer but is not suited to dyeing and also requires colder temperatures.  Type I uses chromic acid and is thinner than Type II.)
 
-Once the oxide layer is grown, the workpiece can be dyed.  Anodizing dyes are readily available in small quantities (e.g., Amazon, Caswell).  Some dyes such as "Rit" have also been used, but anodizing-specific dyes are probably well worth using.  Dyeing takes 5-12 minutes, often at 130 degrees F.
+The layer is grown by immersing the workpiece in an acidic electrolyte; commonly a sulphuric acid solution, but other solutions such as sodium bisulfate can be used.  Current is then run through the workpiece and a second immersed electrode (usually aluminum or lead).  The workpiece is connected to the positive of the power supply and is therefore the anode (hence "anodizing"); the second electrode is the cathode and is connected to the negative of the power supply.
 
-After dye has been introduced into the pores, the workpiece is sealed.  Some solutions such as nickel acetate will seal quickly, but boiling water does a great job (20-30 minutes).  The boiling water apparently converts the outer oxide layer into its hydrated form, which being more bulky seals up the pores.
+It is crucial that the workpiece (and the cathode) have good physical and electrical connection.  One approach to making attachments to the workpieces is using a capacitive-discharge welder.  See the discussion of CDW elsewhere on this site.
 
-Returning to the oxide layer itself, the layer is grown by immersing the workpiece in an acidic electrolyte; commonly a sulphuric acid solution, but other solutions such as sodium bisulfate can be used.  Current is then run through the workpiece and a second immersed electrode (usually aluminum or lead).  The workpiece is connected to the positive of the power supply and is therefore the anode (hence "anodizing"); the second electrode is the cathode and is connected to the negative of the power supply.
+(Note that prior to anodizing, the surface must be finished and thoroughly cleaned.  Anodizing will not cover any surface imperfections, nor will it work with any contamination, including finger prints, oils, etc.)
 
 There are two competing processes at play in anodizing.  The first is the conversion of aluminum to an oxide of aluminum.  This is driven by the electrical current, with oxygen provided by the electrolysis (breakdown) of water which produces oxygen at the workpiece (anode).  (Hydrogen bubbles will be seen forming at the cathode.)  The second process is the dissolution of the forming layer by the acidic electrolyte.  At some point, the two processes will balance out, and no further useful layer growth will occur.  From what this author can determine, this point typically occurs at around 0.001" (1 mil) for Type II anodizing, which is conveniently thick enough to permit dyeing.  Until this point, layer growth can be roughly estimated based on the "720 Rule".
 
 The 720 Rule states that 720 amp-minutes of current per square foot of workpiece will produce 0.001" of anodic oxide.
 
-Typical commercial current density is 12-20 amp per square foot (ASF).  The Low Current Density (LCD) method popularized by Caswell is much lower, around 4.5 ASF.  The lower current takes longer, but obviously requires a smaller power supply, and heats the electrolyte less.
+Typical commercial current density is 12-20 amp per square foot (ASF).  The Low Current Density (LCD) method popularized by Caswell is much lower, around 4.5 ASF (see discussion and resources below).
 
 Given the current density in ASF, the time in minutes for a thickness of T mils is
 time (minutes) = 720 * thickness (mils) / currentDensity (ASF)
@@ -34,26 +34,36 @@ The PAR appears to be related to the current density; higher densities are assoc
 
 (The software has a very rough table mapping current density to PAR, but this is very preliminary.)
 
-It thus appears we have two methods of determining the duration for anodizing; the first is the 720 rule, and a simple timer.  The second is in monitoring the anodizing voltage (and hence, resistance of the oxide layer) and halting when the voltage (resistance) has reached a peak.
+It thus appears we have two methods of determining the duration for anodizing; the first is the 720 rule which gives us an overall time.  The second is in monitoring the anodizing voltage (and hence, resistance of the oxide layer) and halting when the voltage (resistance) has reached a peak.
+
+## Ramping
+
+It apparently is common for commercial anodizers to ramp up the current in the first several minutes of the anodizing process.  The claim is that this produces a more uniform anodized layer on objects that have more complex features.
 
 ## Low Current Density Anodizing
 
-I believe that Paul Yursis may have developed the Low Current Density (LCD) anodizing process popularized by Caswell.  The idea is to radically reduce the current from the industrial levels of 12-20 ASF to a level of around 3-6 ASF, with 4.5 being recommended.
+I believe that Paul Yursis may have developed the Low Current Density (LCD) anodizing process popularized by Caswell.  The idea is to (radically) reduce the current from the industrial levels of 12-20 ASF to a level of around 3-6 ASF, with 4.5 being recommended.
 
 The benefits from LCD anodizing include:
 * lower current means less expensive power supply
 * lower current reduces the maximum voltage (the claim is a maximum voltage of 15V at 6 ASF)
 * no heat build up (i.e., no need for active cooling of the electrolyte)
 
-However, simple application of the 720 rule shows the anodizing time is much longer than at higher ASF.
+However, simple application of the 720 rule shows the anodizing time with LCD will be much longer than at higher ASF.
 
-If we combine the LCD process, the 720 rule, and the idea of PAR, we get the following requirements:
+If we combine the LCD process, the 720 rule, the idea of PAR, and ramping, we get the following requirements:
 * constant-current power supply (a necessity for repeatable, quality results)
-* rampable current over the first few minutes
+* rampable current over the first few minutes (may not be necessary for simple, flat parts)
 * ability to monitor/plot voltage to detect a peak voltage
 * timing to halt based on the 720 rule
 
-The power supply in the project attempts to address these goals.
+The power supply in the project attempts to address these goals, and include other features to simplify the process.
+
+# Post Anodization
+
+Once the oxide layer is grown, the workpiece can be dyed.  Anodizing dyes are readily available in small quantities (e.g., Amazon, Caswell).  Some household dyes such as "Rit" have also been used, but anodizing-specific dyes are probably well worth using.  Dyeing takes 5-12 minutes, often at 130 degrees F.
+
+After dye has been introduced into the pores, the workpiece is sealed.  Some solutions such as nickel acetate will seal quickly, but boiling water does a great job (20-30 minutes).  The boiling water apparently converts the outer oxide layer into its hydrated form, which being more bulky seals up the pores.
 
 # Resources
 
@@ -68,4 +78,12 @@ There is a great overview of the entire process (surface prep, cleaning, anodizi
 Caswell's PDF on Low Current Density Anodizing is very useful:  https://www.caswellplating.com.au/LCD.pdf  In particular, the appendix calls for an intelligent circuit to monitor the voltage so as to shut off just after Peak Anodizing Resistance.
 
 There are many informative (and perhaps non-informative) posts on the following forums:
+
+https://forum.caswellplating.com/  Primarily small-scale anodizing
+
+
+Other general resources:
+
+https://www.finishing.com/letters/#2b  Forum aimed more at professional anodizers
+https://www.finishing.com/faqs/anodizing.shtml
 
