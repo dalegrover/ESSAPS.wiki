@@ -35,3 +35,37 @@ The PAR appears to be related to the current density; higher densities are assoc
 (The software has a very rough table mapping current density to PAR, but this is very preliminary.)
 
 It thus appears we have two methods of determining the duration for anodizing; the first is the 720 rule, and a simple timer.  The second is in monitoring the anodizing voltage (and hence, resistance of the oxide layer) and halting when the voltage (resistance) has reached a peak.
+
+## Low Current Density Anodizing
+
+I believe that Paul Yursis may have developed the Low Current Density (LCD) anodizing process popularized by Caswell.  The idea is to radically reduce the current from the industrial levels of 12-20 ASF to a level of around 3-6 ASF, with 4.5 being recommended.
+
+The benefits from LCD anodizing include:
+* lower current means less expensive power supply
+* lower current reduces the maximum voltage (the claim is a maximum voltage of 15V at 6 ASF)
+* no heat build up (i.e., no need for active cooling of the electrolyte)
+
+However, simple application of the 720 rule shows the anodizing time is much longer than at higher ASF.
+
+If we combine the LCD process, the 720 rule, and the idea of PAR, we get the following requirements:
+* constant-current power supply (a necessity for repeatable, quality results)
+* rampable current over the first few minutes
+* ability to monitor/plot voltage to detect a peak voltage
+* timing to halt based on the 720 rule
+
+The power supply in the project attempts to address these goals.
+
+# Resources
+
+The "bible" of aluminum anodizing appears to be The Surface Treatment and Finishing of Aluminum and Its Alloys, 6th Edition, P.G. Sheasby and R. Pinner, ISBN: 0-904477-21-5, 0-904477-22-3, 0-904477-23-1.
+
+However, the small-scale anodizer might benefit from some friendlier introductions, such as:
+
+"Home Shop Anodizing - Without the Acid", Roger Taylor, The Home Shop Machinist, Jan/Feb 2021, pgs 60-65.  Discusses the use of sodium bisulfate as an alternative to sulfuric acid.  However, does not use a constant-current power supply.  This article is based in large part on the post here:  http://www.observationsblog.com/sciencetechnologyexperiments/anodizing-and-dying-aluminum-without-battery-acid
+
+There is a great overview of the entire process (surface prep, cleaning, anodizing, dyeing, sealing) at https://gordsgarage.wordpress.com/tag/low-current-density/  Note his use of a constant-current source, the 720 rule, and Low-Current Density anodizing.
+
+Caswell's PDF on Low Current Density Anodizing is very useful:  https://www.caswellplating.com.au/LCD.pdf  In particular, the appendix calls for an intelligent circuit to monitor the voltage so as to shut off just after Peak Anodizing Resistance.
+
+There are many informative (and perhaps non-informative) posts on the following forums:
+
