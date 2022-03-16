@@ -83,12 +83,12 @@ There are some informative posts on small-scale anodizing on the following forum
 
 https://forum.caswellplating.com/  Primarily small-scale anodizing
 https://www.finishing.com/letters/#2b  Forum aimed more at professional anodizers
-https://www.hobby-machinist.com/forums/
+https://www.hobby-machinist.com/forums
 https://www.model-engineer.co.uk
 
 
 Other general resources:
 
-https://captaincorrosion.com/handbook-of-anodizing/
+https://captaincorrosion.com/handbook-of-anodizing
 https://www.finishing.com/faqs/anodizing.shtml
 
