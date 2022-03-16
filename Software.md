@@ -1,6 +1,6 @@
-To reduce the cost of the user interface, a WiFi capable microcontroller module is used, a variation of the ESP-32 called the ESP-WROOM-32.  It can be programmed in several different languages, but the C/C++ Arduino environment was picked as being well-documented and fairly easy for people to replicate on a variety of operating systems.
+To reduce the cost of the user interface, a WiFi capable microcontroller module is used, a variation of the ESP-32 called the ESP-WROOM-32.  The module serves a web page that can be accessed from any smart phone or a computer.  The ESP-32 can be programmed in several different languages, but the C/C++ Arduino environment was picked as being well-documented and fairly easy for people to replicate on a variety of operating systems.
 
-The main code is in essaps.ino.  It is not necessarily pretty.  It is written as a state machine; this machine drives the web page served.  In turn, user interaction with the web page drives the state machine.
+The main code is in essaps.ino.  The code is not necessarily pretty.  It is written as a state machine; this machine drives the web page served.  In turn, user interactions with the web page and events (such as discharging the CDW cap) drive the state machine.
 
 A single web address is used, the contents varying by state.  A simple auto refresh every 5 seconds updates the page.
 
