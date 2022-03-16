@@ -81,14 +81,12 @@ The 720 rule from the commercial anodizer perspective:  https://www.pfonline.com
 
 There are some informative posts on small-scale anodizing on the following forums:
 
-https://forum.caswellplating.com/  Primarily small-scale anodizing
-https://www.finishing.com/letters/#2b  Forum aimed more at professional anodizers
-https://www.hobby-machinist.com/forums
-https://www.model-engineer.co.uk
-
+* https://forum.caswellplating.com/  Primarily small-scale anodizing
+* https://www.finishing.com/letters/#2b  Forum aimed more at professional anodizers
+* https://www.hobby-machinist.com/forums
+* https://www.model-engineer.co.uk
 
 Other general resources:
-
-https://captaincorrosion.com/handbook-of-anodizing
-https://www.finishing.com/faqs/anodizing.shtml
+* https://captaincorrosion.com/handbook-of-anodizing
+* https://www.finishing.com/faqs/anodizing.shtml
 
