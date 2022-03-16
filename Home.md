@@ -5,7 +5,7 @@ The goal of this project is to create an automated power supply to support small
 
 The power supply is automated and performs the following:
 
-Given ASF, surface area, ramp time, and target thickness, calculates current, total time, estimated peak voltage, and estimated peak resistance.
+* Given ASF, surface area, ramp time, and target thickness, calculates current, total time, estimated peak voltage, and estimated peak resistance.
 * Ramps up the constant current to the target current.
 * Stops the current and signals the operator if the time is up or (if enabled) a decrease in resistance is detected (i.e., peak anodizing resistance or PAR). The latter has been claimed by some to provide a much more reliable method of maximizing layer thickness independent of electrolyte condition, temperature, etc.
 * Generates plots in real time of the voltage and current.
