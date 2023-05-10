@@ -28,13 +28,15 @@ In Type II anodizing, the electrolyte is ideally kept at 64-68 degrees F (18-20 
 
 The coating is the result of the conversion of aluminum to an oxide.  The coating thus builds both into the workpiece and out.  As a rough rule of thumb, a layer of oxide that is 1 mil thick will add 0.5 mil to the workpiece, the other 0.5 mil representing the workpiece aluminum that has been converted.  (Anodizing both sides of a sheet will obviously double this.)
 
-As the coating thickness increases during anodizing, the resistance increases.  For a constant current power supply, the voltage will therefore increase.  However, especially at low current density, it is observed that the resistance reaches a peak (which it is claimed corresponds to a maximum coating thickness), and then begins to drop.  This Peak Anodizing Resistance (PAR) could therefore act as a direct indication that peak thickness has occurred, independent of other variables such as electrolyte concentration, temperature, etc.
+As the coating thickness increases during anodizing, the resistance increases.  For a constant current power supply, the voltage will therefore increase until equilibrium is reached.
+
+There is the idea that this resistance (inferred from the voltage) can be used to automatically detect when maximum thickness is reached.  The idea (see Paul Yursis, below) is that the resistance not only reaches a maximum, but then starts decreasing, so a Peak Anodizing Resistance (PAR) could therefore act as a direct indication that peak thickness has occurred, independent of other variables such as electrolyte concentration, temperature, etc.  (It does not appear that resistance is used in this way in commercial anodizing, nor does the idea of PAR appear to be used.)  In DIY anodizing, this could be very useful, since it may be more difficult to maintain consistency with the many variables involved such as temperature, pH, agitation, etc.
 
 The PAR appears to be related to the current density; higher densities are associated with a lower PAR.  As well, PAR is influenced by alloy.
 
-(The software has a very rough table mapping current density to PAR, but this is very preliminary.)
+The software has a very rough table mapping current density to PAR, but this is very preliminary.
 
-It thus appears we have two methods of determining the duration for anodizing; the first is the 720 rule which gives us an overall time.  The second is in monitoring the anodizing voltage (and hence, resistance of the oxide layer) and halting when the voltage (resistance) has reached a peak.
+At least theoretically, we have two methods of determining the duration for anodizing; the first is the 720 rule which gives us an overall time.  The second is in monitoring the anodizing voltage (and hence, resistance of the oxide layer) and halting when the voltage (resistance) has reached a peak.
 
 # Ramping
 
@@ -54,7 +56,7 @@ However, simple application of the 720 rule shows the anodizing time with LCD wi
 If we combine the LCD process, the 720 rule, the idea of PAR, and ramping, we get the following requirements:
 * constant-current power supply (a necessity for repeatable, quality results)
 * rampable current over the first few minutes (may not be necessary for simple, flat parts)
-* ability to monitor/plot voltage to detect a peak voltage
+* ability to monitor/plot voltage to detect a peak voltage (i.e., peak resistance)
 * timing to halt based on the 720 rule
 
 The power supply in the project attempts to address these goals, and include other features to simplify the process.
