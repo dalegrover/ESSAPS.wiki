@@ -1,4 +1,6 @@
 ![CDW aluminum wire](https://github.com/dalegrover/ESSAPS/blob/main/images/CDWThumb.jpg)
+[Video of CDW welding](https://www.youtube.com/watch?v=lbNWQ1GPpys)
+
 A good physical and electrical connection must be made between the power supply positive and the workpiece.  For this project, up to 10-20A must reliably be carried.
 
 Aluminum and titanium will not contaminate the electrolyte--however common wire materials like stainless steel, copper, etc., must be avoided.
