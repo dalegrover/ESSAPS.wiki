@@ -8,11 +8,11 @@ Type II anodizing has a porous layer of an aluminum oxide; the porosity allows t
 
 The layer is grown by immersing the workpiece in an acidic electrolyte; commonly a sulphuric acid solution, but other solutions such as sodium bisulfate can be used.  Current is then run through the workpiece and a second immersed electrode (usually aluminum or lead).  The workpiece is connected to the positive of the power supply and is therefore the anode (hence "anodizing"); the second electrode is the cathode and is connected to the negative of the power supply.
 
-It is crucial that the workpiece (and the cathode) have good physical and electrical connection.  One approach to making attachments to the workpieces is using a capacitive-discharge welder.  See the discussion of CDW elsewhere on this site.
+It is crucial that the workpiece (and the cathode) have good physical and electrical connection.  One approach to making attachments to the workpieces is using a capacitive-discharge welder to attach aluminum wire.  See the discussion of CDW elsewhere on this site.
 
-(Note that prior to anodizing, the surface must be finished and thoroughly cleaned.  Anodizing will not cover any surface imperfections, nor will it work with any contamination, including finger prints, oils, etc.)
+(Note that prior to anodizing, the surface must be finished and thoroughly cleaned.  Look for "water-break" test, where if you see water beading into droplets on the surface, you know you have some contamination.  Anodizing will not cover any surface imperfections, nor will it work with any contamination, including finger prints, oils, etc.)
 
-There are two competing processes at play in anodizing.  The first is the conversion of aluminum to an oxide of aluminum.  This is driven by the electrical current, with oxygen provided by the electrolysis (breakdown) of water which produces oxygen at the workpiece (anode).  (Hydrogen bubbles will be seen forming at the cathode.)  The second process is the dissolution of the forming layer by the acidic electrolyte.  At some point, the two processes will balance out, and no further useful layer growth will occur.  From what this author can determine, this point typically occurs at around 0.001" (1 mil) for Type II anodizing, which is conveniently thick enough to permit dyeing.  Until this point, layer growth can be roughly estimated based on the "720 Rule".
+There are two competing processes at play in anodizing.  The first is the conversion of aluminum to an oxide of aluminum.  This is driven by the electrical current, with oxygen provided by the electrolysis (breakdown) of water which produces oxygen at the workpiece (anode).  (Hydrogen bubbles will be seen forming at the cathode.)  The second process is the dissolution of the forming layer by the acidic electrolyte.  At some point, the two processes will balance out, and no further useful layer growth will occur.  From what this author can determine, this point typically occurs at or a little above 0.001" (1 mil) for Type II anodizing, which is conveniently thick enough to permit dyeing.  Until this point, layer growth can be roughly estimated based on the "720 Rule".
 
 The 720 Rule states that 720 amp-minutes of current per square foot of workpiece will produce 0.001" of anodic oxide.
 
@@ -24,7 +24,7 @@ time (minutes) = 720 * thickness (mils) / currentDensity (ASF)
 Example:  For a thickness of 0.7 mils with a (relatively low) current density of 4.5 ASF, we calculate
 720 * 0.7 / 4.5 = 112 minutes
 
-In Type II anodizing, the electrolyte is ideally kept at 70 degrees F.  (The cooler temperatures of Type III anodizing may be the reason Type III layer thickness can be much thicker.)  At high power (and higher current density), such as in commercial processing, it is necessary to actively cool the electrolyte.
+In Type II anodizing, the electrolyte is ideally kept at 64-68 degrees F (18-20 C).  (The cooler temperatures of Type III anodizing may be among the reasons Type III layer thickness can be much thicker.)  At high power (and higher current density), such as in commercial processing, it is necessary to actively cool the electrolyte.
 
 The coating is the result of the conversion of aluminum to an oxide.  The coating thus builds both into the workpiece and out.  As a rough rule of thumb, a layer of oxide that is 1 mil thick will add 0.5 mil to the workpiece, the other 0.5 mil representing the workpiece aluminum that has been converted.  (Anodizing both sides of a sheet will obviously double this.)
 
@@ -61,13 +61,13 @@ The power supply in the project attempts to address these goals, and include oth
 
 # Dyeing and Sealing
 
-Once the oxide layer is grown, the workpiece can be dyed.  Anodizing dyes are readily available in small quantities (e.g., Amazon, Caswell).  Some household dyes such as "Rit" have also been used, but anodizing-specific dyes are probably well worth using.  Dyeing takes 5-12 minutes, often at 130 degrees F.
+Once the oxide layer is grown, the workpiece can be dyed.  Anodizing dyes are readily available in small quantities (e.g., Caswell, Amazon).  Some household dyes such as "Rit" have also been used by DIY anodizers, but anodizing-specific dyes are probably well worth using.  Dyeing takes 5-12 minutes, often at 130 degrees F.  (The dyes will have a recommended procedure.)
 
-After dye has been introduced into the pores, the workpiece is sealed.  Some solutions such as nickel acetate will seal quickly, but boiling water does a great job (20-30 minutes).  The boiling water apparently converts the outer oxide layer into its hydrated form, which being more bulky seals up the pores.
+After dye has been introduced into the pores, the workpiece is sealed.  Some solutions such as nickel acetate will seal the pores quickly, but boiling water does a great job (20-30 minutes).  The boiling water apparently converts the outer oxide layer into its hydrated form, which being more bulky seals up the pores.
 
 # Resources
 
-The "bible" of aluminum anodizing appears to be The Surface Treatment and Finishing of Aluminum and Its Alloys, 6th Edition, P.G. Sheasby and R. Pinner, ISBN: 0-904477-21-5, 0-904477-22-3, 0-904477-23-1.
+The "bible" of aluminum anodizing appears to be _The Surface Treatment and Finishing of Aluminum and Its Alloys_, 6th Edition, P.G. Sheasby and R. Pinner, ISBN: 0-904477-21-5, 0-904477-22-3, 0-904477-23-1.
 
 However, the small-scale anodizer might benefit from some friendlier introductions, such as:
 
