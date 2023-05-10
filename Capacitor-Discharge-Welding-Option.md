@@ -21,24 +21,25 @@ E=(C*V^2)/2
 
 If we can supply 45V (reasonable for the prototype's 48V switcher plus regulator), the above formula gives us a capacitance of about 0.1F (or 100,000 uF) if we want up to 100 Joules of energy per discharge.
 
-If we choose to charge at 1A, this should be around a 4.5 second charge-time.  (v(t)= (i*t)/C)  More than fast enough.  (The Sputwelder took 20 seconds.)  If it is not, the power supply can do up to 10A for a charge time of less than a second.
+If we choose to charge at 1A, this should be around a 4.5 second charge-time.  (Use this equation: v(t)= (i*t)/C)  This should be more than fast enough, and does not require heavy internal wiring.  (The Sputwelder took 20 seconds.)  If it is not, the power supply can do up to 10A for a charge time of less than a second.
 
 The energy level is set by the voltage the capacitor is charged to (see equation above).  Different energy levels may be appropriate to different gauges of aluminum wire.  The programmable power supply allows the charging current and peak voltage to be set easily.
 
-We do include a discharge resistor so the capacitor is discharged when not in use for safety.
 
-Right now the software allows you to either measure or enter the capacitance of the capacitor.  It conducts the measurement by charging from 0V at a known current--another advantage of having a programmable power supply.  The capacitor value could also be hard-coded into the software.
+The hardware includes a discharge resistor so the capacitor is discharged when not in use for safety.
+
+Right now the software allows you to either measure or enter the capacitance of the capacitor.  It measures the capacitance by charging from 0V at a known current--another advantage of having a programmable power supply.  The capacitor value could also be hard-coded into the software.
 
 Can you use a manual constant-current power supply to charge a capacitor for CDW?  Safety and convenience aside, it would give you the same result.  Here we have the microcontroller setting the energy level (via voltage), and can also monitor the voltage on the leads so we know:
-* capacitor is charged and waiting for the discharge welding to occur (maintains the voltage)
+* capacitor is charged and waiting for the discharge welding to occur (maintains the voltage at a low current)
 * discharge has happened, leads are still connected, so drop the current to a very low level (just so we can sense when the lead is taken off the wire)
-* lead is disconnected from the wire, so start charging up again
+* lead is disconnected from the wire, so start charging up again for the next weld
 
-Note that 50V is at the edge of what most people would consider a dangerous voltage.  In addition, however, it is backed by an extremely low impedance source of energy (up to 100J!), so extreme care must be exercised when using the CDW.  Proper eye protection is a must, along with all the normal precautions associated with sparks and high-current sources like capacitors.
+Note that 50V is at the edge of what most people would consider a dangerous voltage.  However, it is backed by an extremely low impedance source of energy (up to 100J!), so extreme care must be exercised when using the CDW.  Proper eye protection is a must, along with all the normal precautions associated with sparks and high-current sources like capacitors.
 
-The value of the capacitor is calculated above, and will be in the 30,000 uF - 100,000 uF range or higher, depending on the peak energy desired and the peak voltage available.  45-50 Joules is probably the minimum energy to support.  The voltage rating of the capacitor should be higher than the highest voltage from the power supply.  For example, pick a 40V capacitor when using a 36V power supply.  A low ESR capacitor would be best for this application.  It would be helpful to find a capacitor expert to list some of the characteristics of the ideal discharge capacitor.
+The value of the capacitor will be in the 30,000 uF - 100,000 uF range or higher, depending on the peak energy desired and the peak voltage available.  45-50 Joules is probably the minimum energy to support.  The voltage rating of the capacitor should be higher than the highest voltage from the power supply.  For example, pick a 40V capacitor when using a 36V power supply.  A low ESR capacitor would be best for this application.  **It would be helpful to find a capacitor expert to list some of the characteristics of the ideal discharge capacitor.**
 
-This prototype used a 48V power supply to roughly agree with the Sputwelder specifications (50V maximum), but increasing the capacitance would allow a lower voltage to work while still delivering the same energy.  Staying with the same family (i.e., the Kemet ALS70 aluminum electrolytic), we find a 63V 91,000 uF is $45 and, if fully charged, would be 180J.  The 40V 270,000 uF fully charged would be 216J, for $48.  It may be the case that reducing the power supply voltage would 1) increase the current available for anodizing for a given size (and cost) of power supply (e.g., 500W), and 2) reduce the voltage exposed to the user. 
+This prototype used a 48V power supply to roughly agree with the Sputwelder specifications (50V maximum), but increasing the capacitance would allow a lower voltage to work while still delivering the same energy.  Staying with the same capacitor family (i.e., the Kemet ALS70 aluminum electrolytic), we find a 63V 91,000 uF is $45 and, if fully charged, would be 180J.  The 40V 270,000 uF fully charged would be 216J, for $48.  It may be the case that reducing the power supply voltage would 1) increase the current available for anodizing for a given size (and cost) of power supply (e.g., 500W), and 2) reduce the voltage exposed to the user. 
 
 (Interesting side note:  anodizing is used in the creation of certain electrolytic capacitors.)
 
@@ -48,7 +49,7 @@ The prototype uses 12 AWG stranded silicone wire and heavy-duty alligator clips 
 
 From the main page select CDW mode.
 If the capacitor value is not given or incorrect, make sure the CDW leads are not touching anything and click the "CAP TEST" button to set the approximate capacitor value.  You can repeat this test if the value doesn't look right.
-Connect the CDW leads, one to the workpiece and one to the aluminum wire.  Do not have them touching.
+Connect the CDW leads, negative (black) to the workpiece and positive (red) to the aluminum wire.  Do not have them touching.
 Enter the desired energy.  Small diameter aluminum wire will require lower energy.  Range is 0-100 J or so.  Press "CALCULATE VOLTAGE".
 Click on "WELD".  Wait for the red LED to light up.  When it is lit, you can bring the wire against the workpiece in a snapping action.  There will be a loud spark.
 The power supply will monitor the connection and not try to charge the capacitor until you disconnect a CDW lead, at which time the capacitor will be charged up.
