@@ -14,6 +14,8 @@ The power supply is automated and performs the following:
 
 This device doesn't do anything that a constant-current power supply plus an attentive person with a calculator can't do. But, it will do the ramping, timing, and peak resistance detection autonomously, freeing the operator to do other things.
 
+**Warning: This process involves powerful chemicals, high voltage, and the discharge of very high current. It is critical to use all appropriate safety measures when using this device and process. The author is not a professional anodizer and may be unaware of other hazards. Consult a professional before using. Any use is at your own risk.**
+
 ## [Type II Anodizing Overview](https://github.com/dalegrover/ESSAPS/wiki/Type-II-Anodizing)
 ## [Hardware](https://github.com/dalegrover/ESSAPS/wiki/Hardware)
 ## [Software](https://github.com/dalegrover/ESSAPS/wiki/Software)
